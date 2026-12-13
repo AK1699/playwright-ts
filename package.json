@@ -1,0 +1,37 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "e2e:ui": "npx playwright test --project=e2e --ui",
+    "api:ui": "npx playwright test --project=api --ui",
+    "smoke:ui": "npx playwright test --project=smoke --ui"
+  },
+  "dependencies": {
+    "eslint": "^10.17.0"
+  },
+  "name": "playwright-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AK1699/playwright-ts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AK1699/playwright-ts/issues"
+  },
+  "homepage": "https://github.com/AK1699/playwright-ts#readme"
+}
